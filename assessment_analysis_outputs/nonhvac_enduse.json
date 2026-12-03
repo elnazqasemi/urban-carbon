@@ -1,0 +1,128 @@
+{
+  "description": "Non-space-conditioning operational end-use intensity for the study archetype, from NREL ResStock (Baltimore).",
+  "subset": {
+    "filter": "in.vintage == '<1940' AND geometry_building_type_recs contains 'Single-Family Attached'",
+    "n": 341,
+    "weighted": true,
+    "floor_area_basis": "in.geometry_floor_area bin midpoint"
+  },
+  "units": "kWh/m2 conditioned floor area per year (site energy)",
+  "provenance_warning": {
+    "file_is_an_upgrade_run": true,
+    "upgrade": "9 - Heat Pump Water Heater (all 2,580 rows)",
+    "consequence": "out.*.energy_consumption describes the POST-upgrade stock; out.natural_gas.hot_water.energy_consumption is identically zero. As-found values require consumption + savings. Only the water heater was altered (upgrade.windows, upgrade.insulation_wall, upgrade.infiltration and all upgrade.hvac_* are NaN for every row), so ResStock-derived ENVELOPE inputs used elsewhere in the study -- notably the in.windows distribution behind the existing-window SHGC of 0.67 (report Sec. 15.8) -- are baseline and unaffected."
+  },
+  "buckets": {
+    "dhw_baseline_electricity": {
+      "p25": 4.29,
+      "median": 11.52,
+      "p75": 23.15,
+      "n": 153
+    },
+    "dhw_baseline_fuel_oil": {
+      "p25": 12.73,
+      "median": 15.4,
+      "p75": 29.69,
+      "n": 5
+    },
+    "dhw_baseline_natural_gas": {
+      "p25": 12.73,
+      "median": 21.46,
+      "p75": 33.89,
+      "n": 178
+    },
+    "dhw_baseline_propane": {
+      "p25": 12.21,
+      "median": 20.39,
+      "p75": 39.51,
+      "n": 5
+    },
+    "dhw_baseline_asfound_mix": {
+      "p25": 9.0,
+      "median": 16.97,
+      "p75": 28.94,
+      "n": 341,
+      "note": "as-found stock, ResStock's own water-heater fuel mix (52% gas / 45% electric resistance); site energy"
+    },
+    "dhw_heat_pump_water_heater": {
+      "p25": 1.68,
+      "median": 3.06,
+      "p75": 5.42,
+      "n": 341,
+      "note": "same dwellings after ResStock upgrade 9 (HPWH, 3.78-3.98 UEF); all-electric site energy"
+    },
+    "appliance_elec": {
+      "p25": 15.34,
+      "median": 27.82,
+      "p75": 41.16,
+      "n": 341,
+      "columns": [
+        "out.electricity.clothes_dryer.energy_consumption..kwh",
+        "out.electricity.clothes_washer.energy_consumption..kwh",
+        "out.electricity.dishwasher.energy_consumption..kwh",
+        "out.electricity.freezer.energy_consumption..kwh",
+        "out.electricity.lighting_exterior.energy_consumption..kwh",
+        "out.electricity.lighting_garage.energy_consumption..kwh",
+        "out.electricity.lighting_interior.energy_consumption..kwh",
+        "out.electricity.plug_loads.energy_consumption..kwh",
+        "out.electricity.range_oven.energy_consumption..kwh",
+        "out.electricity.refrigerator.energy_consumption..kwh",
+        "out.electricity.television.energy_consumption..kwh"
+      ]
+    },
+    "appliance_gas": {
+      "p25": 0.0,
+      "median": 0.0,
+      "p75": 5.03,
+      "n": 341,
+      "columns": [
+        "out.natural_gas.clothes_dryer.energy_consumption..kwh",
+        "out.natural_gas.range_oven.energy_consumption..kwh",
+        "out.propane.clothes_dryer.energy_consumption..kwh",
+        "out.propane.range_oven.energy_consumption..kwh"
+      ]
+    },
+    "internal_gain_cross_check": {
+      "modelled_internal_gain_electricity_kwh_m2yr": 16.4,
+      "resstock_appliance_lighting_plug_kwh_m2yr": 27.82,
+      "note": "ResStock is the larger of the two, as expected: exterior/garage lighting and clothes-dryer exhaust consume electricity without depositing it as conditioned-zone gain. Internal gains in the EnergyPlus model are unchanged by this analysis."
+    }
+  },
+  "total_nonhvac_site_kwh_m2yr_asfound": {
+    "p25": 28.05,
+    "median": 49.15,
+    "p75": 72.74
+  },
+  "dhw_fuel_share_weighted": {
+    "Natural Gas": 0.522,
+    "Electricity": 0.4487,
+    "Fuel Oil": 0.0147,
+    "Propane": 0.0147
+  },
+  "excluded_from_buckets": {
+    "space_conditioning": [
+      "out.electricity.ceiling_fan.energy_consumption..kwh",
+      "out.electricity.cooling.energy_consumption..kwh",
+      "out.electricity.cooling_fans_pumps.energy_consumption..kwh",
+      "out.electricity.heating.energy_consumption..kwh",
+      "out.electricity.heating_fans_pumps.energy_consumption..kwh",
+      "out.electricity.heating_hp_bkup.energy_consumption..kwh",
+      "out.electricity.heating_hp_bkup_fa.energy_consumption..kwh",
+      "out.electricity.mech_vent.energy_consumption..kwh",
+      "out.fuel_oil.heating.energy_consumption..kwh",
+      "out.natural_gas.heating.energy_consumption..kwh",
+      "out.propane.heating.energy_consumption..kwh"
+    ],
+    "out_of_scope_tokens": [
+      "pool",
+      "spa",
+      "ev_charging",
+      "well_pump",
+      "pv",
+      "hot_water_solar_th",
+      "fireplace",
+      "grill"
+    ]
+  },
+  "source": "NREL ResStock, baltimore_Resstock.csv (same subset as the existing-window SHGC derivation, report Sec. 15.8)"
+}

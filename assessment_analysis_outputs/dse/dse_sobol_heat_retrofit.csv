@@ -1,0 +1,12 @@
+input,label,S1,ST,is_group
+wall_ins_mm,Wall R-value,0.7931,0.8894,False
+morphology_group,morphology_group,0.0573,0.0958,True
+airseal_effort,Airtightness,0.0282,0.0868,False
+attachment,Attachment (BSF lever),0.0484,0.0841,False
+hrv_eff,Heat recovery,0.0196,0.0256,False
+floors,Stories (= FAR),0.008,0.0089,False
+glazing,Glazing (U/SHGC),0.0016,0.003,False
+foot_short_m,Footprint width,0.001,0.0026,False
+roof_ins_mm,Roof R-value,0.0019,0.0015,False
+foot_aspect,Footprint aspect,0.0,0.0013,False
+wwr,WWR,0.0001,0.0001,False

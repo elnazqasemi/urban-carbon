@@ -1,0 +1,10 @@
+FAR,storeys,structure,envelope,label,sv_min,sv_max,life_mid_kg_m2yr,d_op_per_0.1SV,d_emb_per_0.1SV,d_lifecycle_per_0.1SV,rel_life_pct_per_0.1SV,emb_share_of_penalty_pct,r2_life
+1.0,2,light wood,E1,IECC 2021,0.482,0.95,7.98,0.481,18.76,0.794,9.9,39.0,0.9999
+1.0,2,light wood,E2,Deep,0.482,0.95,4.6,0.312,21.15,0.666,14.5,53.0,1.0
+1.0,2,light wood,E3,Passive House,0.482,0.95,4.1,0.235,23.5,0.627,15.3,62.0,1.0
+4.5,9,concrete,E1,IECC 2021,0.214,0.682,7.97,0.551,18.76,0.865,10.9,36.0,1.0
+4.5,9,concrete,E2,Deep,0.214,0.682,4.93,0.323,21.13,0.677,13.7,52.0,1.0
+4.5,9,concrete,E3,Passive House,0.214,0.682,4.73,0.205,23.53,0.598,12.6,66.0,0.9996
+6.0,12,concrete,E1,IECC 2021,0.194,0.663,7.82,0.557,18.7,0.871,11.1,36.0,1.0
+6.0,12,concrete,E2,Deep,0.194,0.663,4.88,0.316,21.11,0.665,13.6,53.0,0.9999
+6.0,12,concrete,E3,Passive House,0.194,0.663,4.77,0.181,23.45,0.576,12.1,68.0,0.9986

@@ -1,0 +1,16 @@
+input,importance,sd
+ach50,1.2825,0.0854
+n_party,0.1127,0.0103
+cool_cop,0.047,0.0086
+heat_eff,0.0425,0.0077
+hrv_eff,0.0352,0.0034
+wall_R_ip,0.0092,0.0017
+structure_ec,0.0041,0.0004
+foot_short_m,0.0036,0.0011
+foot_aspect,0.0028,0.0006
+wwr,0.0024,0.0005
+floors,0.0019,0.0003
+window_U,0.0013,0.0001
+roof_R_ip,0.001,0.0002
+window_SHGC,0.0007,0.0001
+is_new,0.0001,0.0

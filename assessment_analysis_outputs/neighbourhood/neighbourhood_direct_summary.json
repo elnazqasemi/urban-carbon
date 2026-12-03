@@ -1,0 +1,52 @@
+{
+  "buildings_total": 906,
+  "buildings_simulated": 875,
+  "floor_area_simulated_pct": 99.0,
+  "neighbourhood_lc_t": {
+    "as_found": 240110.0,
+    "as_found_hp": 133868.0,
+    "deep": 35597.0,
+    "iecc": 65633.0,
+    "passive_house": 30510.0
+  },
+  "neighbourhood_saving_pct": {
+    "as_found": 0.0,
+    "as_found_hp": 44.2,
+    "deep": 85.2,
+    "iecc": 72.7,
+    "passive_house": 87.3
+  },
+  "as_found_intensity_kg_m2yr_p10_p50_p90": [
+    24.7,
+    26.7,
+    36.5
+  ],
+  "deep_saving_per_building_pct_p10_p50_p90": [
+    83.9,
+    84.5,
+    86.2
+  ],
+  "bsf_coefficient": {
+    "as_found": {
+      "per_0.1SV_kg_m2yr": 3.869,
+      "r2": 0.896
+    },
+    "as_found_hp": {
+      "per_0.1SV_kg_m2yr": 2.126,
+      "r2": 0.893
+    },
+    "deep": {
+      "per_0.1SV_kg_m2yr": 0.521,
+      "r2": 0.977
+    },
+    "iecc": {
+      "per_0.1SV_kg_m2yr": 0.674,
+      "r2": 0.985
+    },
+    "passive_house": {
+      "per_0.1SV_kg_m2yr": 0.447,
+      "r2": 0.963
+    }
+  },
+  "attenuation_as_found_hp_over_PH": 4.76
+}

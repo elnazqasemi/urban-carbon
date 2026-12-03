@@ -1,0 +1,249 @@
+{
+  "space_only_30yr": {
+    "rungs": [
+      "Existing, gas",
+      "IECC + HP",
+      "Deep + HP",
+      "New, deep",
+      "New, PH"
+    ],
+    "embodied_share_pct": [
+      0.5,
+      14.6,
+      30.2,
+      43.0,
+      51.0
+    ],
+    "lifecycle_t": [
+      101.18,
+      29.73,
+      17.15,
+      20.23,
+      18.4
+    ],
+    "inversion_range_pct": [
+      0.5,
+      51.0
+    ]
+  },
+  "space_only_50yr": {
+    "rungs": [
+      "Existing, gas",
+      "IECC + HP",
+      "Deep + HP",
+      "New, deep",
+      "New, PH"
+    ],
+    "embodied_share_pct": [
+      0.6,
+      14.2,
+      28.8,
+      38.0,
+      45.4
+    ],
+    "lifecycle_t": [
+      168.81,
+      49.32,
+      28.01,
+      31.04,
+      27.51
+    ],
+    "inversion_range_pct": [
+      0.6,
+      45.4
+    ]
+  },
+  "space_only_60yr": {
+    "rungs": [
+      "Existing, gas",
+      "IECC + HP",
+      "Deep + HP",
+      "New, deep",
+      "New, PH"
+    ],
+    "embodied_share_pct": [
+      0.5,
+      12.1,
+      25.2,
+      33.8,
+      41.0
+    ],
+    "lifecycle_t": [
+      202.35,
+      57.79,
+      32.0,
+      34.88,
+      30.52
+    ],
+    "inversion_range_pct": [
+      0.5,
+      41.0
+    ]
+  },
+  "space_only_70yr": {
+    "rungs": [
+      "Existing, gas",
+      "IECC + HP",
+      "Deep + HP",
+      "New, deep",
+      "New, PH"
+    ],
+    "embodied_share_pct": [
+      0.7,
+      12.9,
+      26.5,
+      34.3,
+      41.2
+    ],
+    "lifecycle_t": [
+      236.44,
+      68.03,
+      38.0,
+      40.97,
+      35.76
+    ],
+    "inversion_range_pct": [
+      0.7,
+      41.2
+    ]
+  },
+  "with_dhw_appliances_30yr": {
+    "rungs": [
+      "Existing, gas",
+      "IECC + HP",
+      "Deep + HP",
+      "New, deep",
+      "New, PH"
+    ],
+    "embodied_share_pct": [
+      0.4,
+      6.7,
+      10.0,
+      15.8,
+      17.7
+    ],
+    "lifecycle_t": [
+      146.96,
+      64.41,
+      51.82,
+      54.91,
+      53.07
+    ],
+    "inversion_range_pct": [
+      0.4,
+      17.7
+    ]
+  },
+  "with_dhw_appliances_50yr": {
+    "rungs": [
+      "Existing, gas",
+      "IECC + HP",
+      "Deep + HP",
+      "New, deep",
+      "New, PH"
+    ],
+    "embodied_share_pct": [
+      0.4,
+      6.5,
+      9.4,
+      13.3,
+      14.7
+    ],
+    "lifecycle_t": [
+      245.11,
+      107.11,
+      85.8,
+      88.83,
+      85.31
+    ],
+    "inversion_range_pct": [
+      0.4,
+      14.7
+    ]
+  },
+  "with_dhw_appliances_60yr": {
+    "rungs": [
+      "Existing, gas",
+      "IECC + HP",
+      "Deep + HP",
+      "New, deep",
+      "New, PH"
+    ],
+    "embodied_share_pct": [
+      0.4,
+      5.5,
+      7.9,
+      11.3,
+      12.5
+    ],
+    "lifecycle_t": [
+      293.91,
+      127.14,
+      101.35,
+      104.23,
+      99.87
+    ],
+    "inversion_range_pct": [
+      0.4,
+      12.5
+    ]
+  },
+  "with_dhw_appliances_70yr": {
+    "rungs": [
+      "Existing, gas",
+      "IECC + HP",
+      "Deep + HP",
+      "New, deep",
+      "New, PH"
+    ],
+    "embodied_share_pct": [
+      0.5,
+      5.9,
+      8.5,
+      11.5,
+      12.6
+    ],
+    "lifecycle_t": [
+      343.26,
+      148.94,
+      118.91,
+      121.88,
+      116.67
+    ],
+    "inversion_range_pct": [
+      0.5,
+      12.6
+    ]
+  },
+  "deep_retrofit_saving_pct": {
+    "space_only_30yr": 83.1,
+    "space_only_50yr": 83.4,
+    "space_only_60yr": 84.2,
+    "space_only_70yr": 83.9,
+    "with_dhw_appliances_30yr": 64.7,
+    "with_dhw_appliances_50yr": 65.0,
+    "with_dhw_appliances_60yr": 65.5,
+    "with_dhw_appliances_70yr": 65.4
+  },
+  "nonhvac_enduse_applied_kwh_m2yr": {
+    "dhw_gas_kwh_m2": 21.46,
+    "dhw_hpwh_kwh_m2": 3.06,
+    "appliance_elec_kwh_m2": 27.82,
+    "appliance_gas_kwh_m2": 0.0
+  },
+  "b4_model": {
+    "equipment_life_yr": {
+      "M0": 20,
+      "M1": 20,
+      "M2": 15
+    },
+    "equipment_kg": {
+      "M0": 500.0,
+      "M1": 600.0,
+      "M2": 800.0
+    },
+    "window_life_yr": 30,
+    "note": "installs = ceil(horizon/life); the as-found M0 furnace is sunk at year 0 so only its replacements count. The same model (study_horizon.py) is used by run_full_matrix.py at the primary period."
+  },
+  "grid_note": "declining trajectory falls linearly 0.30 -> 0.10 kgCO2e/kWh over 30 years and is held at 0.10 thereafter"
+}

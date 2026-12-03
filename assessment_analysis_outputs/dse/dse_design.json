@@ -1,0 +1,74 @@
+{
+  "n_total": 650,
+  "blocks": {
+    "new": 350,
+    "retrofit": 250,
+    "existing": 50
+  },
+  "design_modes": {
+    "free": 410,
+    "anchored": 240
+  },
+  "seed": 20260803,
+  "wwr_retrofit_range": [
+    0.06,
+    0.16
+  ],
+  "wwr_retrofit_source": "measured street-level detection",
+  "tier_thresholds_wall_R_ip": {
+    "iecc": {
+      "retrofit": 15.0,
+      "new": 18.0
+    },
+    "deep": {
+      "retrofit": 23.5,
+      "new": 29.0
+    },
+    "passive_house": {
+      "retrofit": 34.0,
+      "new": 40.0
+    }
+  },
+  "sources": {
+    "footprint": "CARE footprints, n=852 residential, P5-P95 of measured geometry",
+    "storeys_existing": "CARE Style_Desc: 657 two-storey, 191 three-storey",
+    "storeys_new": "report Section 5: FAR 1/4.5/6 -> 2/9/12 storeys at coverage 0.5",
+    "attachment": "CARE: 74.7% centre, 24.3% end (by floor area); detached is a counterfactual",
+    "wall_retrofit": "IECC 2021 R402.1.3 mass wall R-8/13 (R-13 interior); PH per report Section 5",
+    "wall_new": "IECC 2021 R402.1.3 wood wall R-20+5ci; PH whole-wall ~R-40",
+    "roof": "as-found R-19 = ResStock 2024.2 weighted median (pre-1940 Baltimore SFA, n=341); IECC 2021 R402.1.3 ceiling R-60, R-49 via R402.2.1 raised-heel truss",
+    "glazing": "IECC 2021 R402.1.2 U<=0.30 IP (1.70 SI), SHGC<=0.40; PH-class triple 0.8/0.45",
+    "airtightness": "IECC 2021 R402.4.1.2 <=3 ACH50; as-found 10-40 ACH50 (ResStock 2024.2 P10-P90, median 20, pre-1940 Baltimore SFA, n=341); deep 1; Passive House 0.6. ACH_nat = ACH50/20 (LBL climate factor N=20)",
+    "ventilation": "ASHRAE 62.2 ~0.35 ACH; HRV modelled as reduced thermal-equivalent flow",
+    "mechanical": "DOE federal minimums / ENERGY STAR v6.1 / NEEP ccASHP list",
+    "structure": "IBC Type V light frame <=5 storeys; Type IV-A mass timber; RC above",
+    "wwr_existing": "measured by street-level object detection (wwr_archetype.py)",
+    "wwr_new": "design range; IECC regulates window U/SHGC, not WWR, for residential"
+  },
+  "engineering_assumptions": {
+    "airtightness_bands_retrofit": {
+      "0": [
+        8.0,
+        40.0
+      ],
+      "50": [
+        3.0,
+        10.0
+      ],
+      "75": [
+        1.0,
+        5.0
+      ],
+      "999": [
+        0.5,
+        2.5
+      ]
+    },
+    "airtightness_new": [
+      0.5,
+      5.0
+    ],
+    "airtightness_note": "achievable ACH50 as a function of wall-work depth -- engineering judgement anchored on ResStock (18), IECC R402.4.1.2 (3), deep (1) and Passive House (0.6)",
+    "mass_timber_height_limit": 12
+  }
+}

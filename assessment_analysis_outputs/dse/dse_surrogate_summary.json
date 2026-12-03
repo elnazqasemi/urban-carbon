@@ -1,0 +1,94 @@
+{
+  "n_envelope_runs": 650,
+  "n_carbon_rows": 1600,
+  "features": [
+    "foot_short_m",
+    "foot_aspect",
+    "floors",
+    "n_party",
+    "wwr",
+    "wall_R_ip",
+    "roof_R_ip",
+    "window_U",
+    "window_SHGC",
+    "ach50",
+    "hrv_eff"
+  ],
+  "n_train": 520,
+  "n_test": 130,
+  "targets": {
+    "heat_load_kwh_m2": {
+      "selected": "gaussian_process",
+      "cv_out_of_fold": {
+        "random_forest": {
+          "r2": 0.9695,
+          "rmse": 7.657,
+          "mae": 4.635,
+          "cv_rmse_pct": 20.66,
+          "nmbe_pct": -0.96
+        },
+        "gradient_boosting": {
+          "r2": 0.9851,
+          "rmse": 5.342,
+          "mae": 3.262,
+          "cv_rmse_pct": 14.41,
+          "nmbe_pct": -0.49
+        },
+        "gaussian_process": {
+          "r2": 0.9955,
+          "rmse": 2.944,
+          "mae": 1.377,
+          "cv_rmse_pct": 7.94,
+          "nmbe_pct": -0.43
+        }
+      },
+      "held_out_test": {
+        "r2": 0.9918,
+        "rmse": 3.547,
+        "mae": 1.62,
+        "cv_rmse_pct": 9.81,
+        "nmbe_pct": 2.03
+      }
+    },
+    "cool_load_kwh_m2": {
+      "selected": "gaussian_process",
+      "cv_out_of_fold": {
+        "random_forest": {
+          "r2": 0.916,
+          "rmse": 3.975,
+          "mae": 2.802,
+          "cv_rmse_pct": 16.07,
+          "nmbe_pct": -0.93
+        },
+        "gradient_boosting": {
+          "r2": 0.9502,
+          "rmse": 3.06,
+          "mae": 2.069,
+          "cv_rmse_pct": 12.37,
+          "nmbe_pct": -1.11
+        },
+        "gaussian_process": {
+          "r2": 0.9909,
+          "rmse": 1.309,
+          "mae": 0.752,
+          "cv_rmse_pct": 5.29,
+          "nmbe_pct": -0.01
+        }
+      },
+      "held_out_test": {
+        "r2": 0.9922,
+        "rmse": 1.083,
+        "mae": 0.658,
+        "cv_rmse_pct": 4.41,
+        "nmbe_pct": 0.15
+      }
+    }
+  },
+  "lifecycle_held_out": {
+    "r2": 0.9686,
+    "rmse": 96.199,
+    "mae": 57.054,
+    "cv_rmse_pct": 14.54,
+    "nmbe_pct": 0.09
+  }
+}

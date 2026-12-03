@@ -1,0 +1,5 @@
+case,wall_U_W_m2K,heating_kWh_m2yr,cooling_kWh_m2yr
+A_base,1.583,102.61,37.79
+B_base,1.274,99.93,36.99
+A_retro,0.386,88.94,32.99
+B_retro,0.371,88.87,33.0

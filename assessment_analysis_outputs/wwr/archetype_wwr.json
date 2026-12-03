@@ -1,0 +1,23 @@
+{
+  "wwr_existing": 0.166,
+  "basis": "measured",
+  "method": "Manual measurement in AutoCAD from Google Street View facade imagery",
+  "n": 50,
+  "statistics": {
+    "mean": 0.166,
+    "median": 0.170,
+    "std": 0.039,
+    "min": 0.07,
+    "max": 0.28,
+    "q25": 0.150,
+    "q75": 0.1875
+  },
+  "source_file": "Broadway_East_Cad50smpl (1).xlsx",
+  "source_column": "Cad_WWR",
+  "population": "Broadway East, Baltimore -- pre-1940 brick rowhouse typology, accepted as a proxy for the CARE study area (scope decision 2026-08-03)",
+  "why_cad_not_detector": "The CAD column is the manually measured ground truth. The object-detection output over the same 50 buildings reads 0.208 against 0.166 -- a +0.042 bias -- with a standard deviation of 0.154 against 0.039 and a maximum of 0.995, which is physically impossible. Its aggregate mean over all 372 detections (0.168) happens to sit close to the CAD mean, but that is coincidence, not accuracy. Only the measured column is used.",
+  "applies_to": "S0E0 (existing envelope) only. S1/S2 retrofits keep 0.10 and S3 keeps its 0.10/0.20/0.40 design sweep, per the scope decision of 2026-08-03.",
+  "caveat": "Street View sees the street elevation only. Baltimore rowhouse rear facades are typically less glazed than fronts, so applying a front-facade median to both exposed walls is an upper bound on whole-envelope glazing.",
+  "consequence_to_state": "With the measured value on S0E0 alone, the Existing rung of the envelope ladder sits at a different WWR from the IECC/Deep/PH rungs, so the E0->E1 level step mixes a glazing change with the envelope change. The shape-factor coefficients themselves are unaffected: each is fitted across the three attachment positions at constant envelope AND constant WWR.",
+  "created": "2026-08-25"
+}

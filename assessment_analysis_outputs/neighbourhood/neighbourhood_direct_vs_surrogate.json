@@ -1,0 +1,259 @@
+{
+ "buildings_simulated": 875,
+ "in_surrogate_domain": 751,
+ "outside_surrogate_domain": 124,
+ "energyplus_runs": 3500,
+ "failed_runs": 0,
+ "minutes": 8.5,
+ "agreement_in_domain_by_tier": {
+  "as_found": {
+   "n_buildings": 751,
+   "heat": {
+    "r2": 0.9898,
+    "rmse": 1.64,
+    "mae": 1.372,
+    "cv_rmse_pct": 1.5,
+    "nmbe_pct": 0.74
+   },
+   "cool": {
+    "r2": 0.9892,
+    "rmse": 0.953,
+    "mae": 0.836,
+    "cv_rmse_pct": 2.58,
+    "nmbe_pct": 1.74
+   },
+   "lc_t": {
+    "r2": 0.9985,
+    "rmse": 4.635,
+    "mae": 3.674,
+    "cv_rmse_pct": 1.7,
+    "nmbe_pct": 0.94
+   },
+   "lc_rel_err_pct_p50_p95_max": [
+    1.37,
+    2.8,
+    5.55
+   ]
+  },
+  "as_found_hp": {
+   "n_buildings": 751,
+   "heat": {
+    "r2": 0.9898,
+    "rmse": 1.64,
+    "mae": 1.372,
+    "cv_rmse_pct": 1.5,
+    "nmbe_pct": 0.74
+   },
+   "cool": {
+    "r2": 0.9892,
+    "rmse": 0.953,
+    "mae": 0.836,
+    "cv_rmse_pct": 2.58,
+    "nmbe_pct": 1.74
+   },
+   "lc_t": {
+    "r2": 0.9985,
+    "rmse": 2.538,
+    "mae": 2.023,
+    "cv_rmse_pct": 1.67,
+    "nmbe_pct": 0.94
+   },
+   "lc_rel_err_pct_p50_p95_max": [
+    1.36,
+    2.72,
+    5.49
+   ]
+  },
+  "deep": {
+   "n_buildings": 751,
+   "heat": {
+    "r2": 0.9915,
+    "rmse": 0.366,
+    "mae": 0.31,
+    "cv_rmse_pct": 1.79,
+    "nmbe_pct": -0.55
+   },
+   "cool": {
+    "r2": 0.9731,
+    "rmse": 0.485,
+    "mae": 0.416,
+    "cv_rmse_pct": 4.19,
+    "nmbe_pct": 3.22
+   },
+   "lc_t": {
+    "r2": 0.9992,
+    "rmse": 0.435,
+    "mae": 0.337,
+    "cv_rmse_pct": 1.07,
+    "nmbe_pct": -0.0
+   },
+   "lc_rel_err_pct_p50_p95_max": [
+    0.78,
+    2.05,
+    3.07
+   ]
+  },
+  "iecc": {
+   "n_buildings": 751,
+   "heat": {
+    "r2": 0.8645,
+    "rmse": 1.828,
+    "mae": 1.519,
+    "cv_rmse_pct": 3.79,
+    "nmbe_pct": 2.56
+   },
+   "cool": {
+    "r2": 0.9382,
+    "rmse": 0.861,
+    "mae": 0.689,
+    "cv_rmse_pct": 5.13,
+    "nmbe_pct": 1.16
+   },
+   "lc_t": {
+    "r2": 0.9909,
+    "rmse": 2.858,
+    "mae": 2.114,
+    "cv_rmse_pct": 3.83,
+    "nmbe_pct": 2.19
+   },
+   "lc_rel_err_pct_p50_p95_max": [
+    2.48,
+    6.45,
+    9.75
+   ]
+  },
+  "passive_house": {
+   "n_buildings": 751,
+   "heat": {
+    "r2": 0.9889,
+    "rmse": 0.377,
+    "mae": 0.277,
+    "cv_rmse_pct": 2.66,
+    "nmbe_pct": 1.31
+   },
+   "cool": {
+    "r2": 0.9947,
+    "rmse": 0.242,
+    "mae": 0.146,
+    "cv_rmse_pct": 2.02,
+    "nmbe_pct": 0.17
+   },
+   "lc_t": {
+    "r2": 0.9991,
+    "rmse": 0.38,
+    "mae": 0.287,
+    "cv_rmse_pct": 1.09,
+    "nmbe_pct": 0.55
+   },
+   "lc_rel_err_pct_p50_p95_max": [
+    0.64,
+    2.28,
+    2.65
+   ]
+  }
+ },
+ "agreement_in_domain_all_tiers": {
+  "n_buildings": 751,
+  "heat": {
+   "r2": 0.999,
+   "rmse": 1.341,
+   "mae": 0.97,
+   "cv_rmse_pct": 2.23,
+   "nmbe_pct": 0.97
+  },
+  "cool": {
+   "r2": 0.9968,
+   "rmse": 0.755,
+   "mae": 0.585,
+   "cv_rmse_pct": 3.31,
+   "nmbe_pct": 1.64
+  },
+  "lc_t": {
+   "r2": 0.9994,
+   "rmse": 2.699,
+   "mae": 1.687,
+   "cv_rmse_pct": 2.35,
+   "nmbe_pct": 1.01
+  },
+  "lc_rel_err_pct_p50_p95_max": [
+   1.19,
+   4.22,
+   9.75
+  ]
+ },
+ "agreement_outside_domain_all_tiers": {
+  "n_buildings": 124,
+  "heat": {
+   "r2": 0.9958,
+   "rmse": 2.647,
+   "mae": 1.912,
+   "cv_rmse_pct": 4.55,
+   "nmbe_pct": 1.67
+  },
+  "cool": {
+   "r2": 0.9803,
+   "rmse": 1.693,
+   "mae": 1.396,
+   "cv_rmse_pct": 7.98,
+   "nmbe_pct": 5.07
+  },
+  "lc_t": {
+   "r2": 0.9986,
+   "rmse": 5.266,
+   "mae": 3.249,
+   "cv_rmse_pct": 4.41,
+   "nmbe_pct": 1.17
+  },
+  "lc_rel_err_pct_p50_p95_max": [
+   2.4,
+   9.87,
+   17.35
+  ]
+ },
+ "totals_in_domain_t": {
+  "energyplus": {
+   "as_found": 205036.0,
+   "as_found_hp": 114314.0,
+   "deep": 30393.0,
+   "iecc": 55967.0,
+   "passive_house": 26045.0
+  },
+  "surrogate": {
+   "as_found": 206966.0,
+   "as_found_hp": 115389.0,
+   "deep": 30393.0,
+   "iecc": 57192.0,
+   "passive_house": 26190.0
+  }
+ },
+ "totals_all_direct_t": {
+  "as_found": 240110.0,
+  "as_found_hp": 133868.0,
+  "deep": 35597.0,
+  "iecc": 65633.0,
+  "passive_house": 30510.0
+ },
+ "bsf_coeff_in_domain": {
+  "energyplus": {
+   "as_found": 3.87,
+   "as_found_hp": 2.127,
+   "deep": 0.521,
+   "iecc": 0.674,
+   "passive_house": 0.447
+  },
+  "surrogate": {
+   "as_found": 3.629,
+   "as_found_hp": 1.995,
+   "deep": 0.515,
+   "iecc": 0.613,
+   "passive_house": 0.441
+  }
+ },
+ "bsf_coeff_all_direct": {
+  "as_found": 3.869,
+  "as_found_hp": 2.126,
+  "deep": 0.521,
+  "iecc": 0.674,
+  "passive_house": 0.447
+ }
+}
